@@ -1,0 +1,68 @@
+body {
+	background-color:#FFFFE0;
+    text-align:justify;
+
+	}
+h1 { 
+	background-color:#6c3c0c;
+	color:#ffffff;
+	text-align:center;
+	font-size:80px;
+}
+h2 { 
+	font-size:60px;
+	text-shadow:2px 2px 5px #aaaaaa;
+}
+*{
+	font-family:arial,sans-serif;
+	margin: 0;
+}
+h3{ 
+	
+	font-size:50px;
+	text-shadow:2px 2px 5px #aaaaaa;
+    background-color:#6c3c0c;
+	color:#ffffff;
+	text-align:center;
+}
+p {
+    font-family:Times;
+	font-size:20px;	
+	text-align:justify;
+}
+ul{
+	list-style-type:square;
+	text-align:justify;
+}
+li{
+	font-size:20px;
+	 font-family:Times;
+	 text-align:center;
+	 text-align:justify;
+}
+
+img{
+	display:block;
+	margin-left:auto;
+	margin-right: auto;
+	width: 20%;
+}
+#imagens_lado_lado{
+	display:block;
+	margin-left:auto;
+	margin-right: auto;
+	margin-left: 40%;
+}
+#imagem_centro{
+	display:block;
+	margin-left:auto;
+	margin-right: auto;
+}
+
+footer {
+    
+	 text-align:justify;
+}
+a:hover, a:active {
+	background-color: red;
+  }
